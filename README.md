@@ -1,3 +1,47 @@
+# SanaCare
+
+A responsive health and wellness tracking prototype that brings daily habits, measurements, medicines and recovery notes into one dashboard. The project was rebuilt from saved design references and runs locally with a Node.js API and SQLite.
+
+**[Explore the interactive demo](https://shivam11024210258.github.io/SanaCare/)** · [Run locally](#run-locally) · [Project structure](#project-structure)
+
+> The online demo uses sample data in your browser session. It does not connect to the account backend or a live AI service. Please do not enter personal or medical information.
+
+## Dashboard preview
+
+Desktop dashboard with sample data
+
+![SanaCare desktop dashboard showing daily habits and trends](docs/dashboard.png)
+
+Mobile dashboard with sample data
+
+<img src="docs/mobile.png" alt="SanaCare mobile dashboard" width="330">
+
+## Features
+
+- Daily habit tracking and selectable trend charts
+- Weight, sleep, mood and body measurements
+- Medicine schedules, meal planning and recovery journal
+- Local accounts with separate SQLite records
+- A local wellness guide and an optional configured AI connection
+- Responsive layout, dark mode, keyboard command menu and undo for supported actions
+
+## Technology
+
+JavaScript · HTML · CSS · Node.js 24 · SQLite
+
+## Project structure
+
+- `frontend/` — application interface and assets
+- `backend/` — Node.js API, account management and assistant integration
+- `docs/` — browser-only portfolio demo and screenshots
+- `START_SANACARE.bat` — Windows launcher
+
+## Project status
+
+This is a portfolio prototype. The full app runs locally. Public deployment, actual email delivery, AI provider integration and real-device camera use require further configuration and testing. It has not received a professional security or clinical review and should not be used for real patient data.
+
+---
+
 # SanaCare setup
 
 This build runs locally or as one Render web service with one persistent disk. It uses Node.js 24, SQLite and Resend for password recovery. Public deployment and live email require your own accounts, a verified email domain and a Render paid web service with a persistent disk. Keep the repository private until you have reviewed the code and assets.
