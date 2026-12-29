@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#f4f8f9">
+  <meta name="description" content="Track your daily habits, medicine schedule, measurements and recovery with SanaCare.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SanaCare">
+  <meta property="og:title" content="SanaCare · Your daily health summary">
+  <meta property="og:description" content="Your daily plan, measurements and health journal in one place.">
+  <meta property="og:image" content="__ORIGIN__/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SanaCare daily habits and an illustrative sleep chart">
+  <meta property="og:url" content="__ORIGIN__/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="__ORIGIN__/preview.png">
+  <title>SanaCare | Personal wellness</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="modulepreload" href="/interactions.js">
+  <link rel="modulepreload" href="/blurhash.js">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <div class="navigation-dock">
+      <nav id="navigation" aria-label="Main navigation"></nav>
+    </div>
+    <main id="main" tabindex="-1">
+      <div class="loading" role="status" aria-label="Loading SanaCare"><span></span><span></span><span></span></div>
+    </main>
+  </div>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <dialog id="commands" aria-label="Command menu">
+    <div class="command-search"><input type="search" placeholder="Search SanaCare" aria-label="Search commands" autocomplete="off" autofocus>
+      <button type="button" data-close>Close</button></div>
+    <div class="command-body"><div id="groups"></div><div id="results"></div></div>
+  </dialog>
+  <dialog id="information" aria-labelledby="information-title">
+    <h2 id="information-title"></h2>
+    <p id="information-text"></p>
+    <form method="dialog"><button class="primary">Close</button></form>
+  </dialog>
+  <dialog id="emergency" aria-labelledby="emergency-title">
+    <h2 id="emergency-title">Emergency help</h2>
+    <p>If someone is having trouble breathing, is unresponsive, or has severe bleeding, call your local emergency number immediately.</p>
+    <p>SanaCare cannot place an emergency call or dispatch help.</p>
+    <form method="dialog"><button class="primary">Close</button></form>
+  </dialog>
+</body>
+</html>
